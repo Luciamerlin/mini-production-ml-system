@@ -1,0 +1,8 @@
+{
+  "optimal_threshold": 0.4579,
+  "default_prior_churn_rate": 0.2498,
+  "train_samples": 5600,
+  "val_samples": 1200,
+  "test_samples": 1200,
+  "feature_count_transformed": 18
+}
